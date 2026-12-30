@@ -587,23 +587,6 @@ html{background:#050505}body{background:#050505;color:#f7f7f7;letter-spacing:0;l
 .brand-item{min-height:132px;}
 @media(max-width:760px){.brand-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}.brand-logo-asset.supplied-logo{max-width:145px!important;max-height:66px!important}}
 @media(max-width:460px){.brand-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}}
-
-/* Responsive opening title: keep the full name visible on narrower desktop/laptop screens. */
-@media (min-width: 761px) and (max-width: 1500px) {
-  .opening-name {
-    width: 100%;
-    max-width: 100%;
-    font-size: clamp(108px, 14.8vw, 222px);
-    letter-spacing: -0.075em;
-    text-align: center;
-  }
-  .opening-name > span {
-    width: 100%;
-    box-sizing: border-box;
-    overflow: visible;
-  }
-}
-
 </style>
 <style>
 /* Type-led homepage: quiet, editorial and interaction through language rather than decoration. */
@@ -656,8 +639,8 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .opening-title-wrap{padding:5vh 0 4vh}
 .opening-index{font-size:10px;letter-spacing:.18em;color:rgba(255,255,255,.48);margin:0 0 26px}
 .opening-index span{color:var(--red);padding:0 7px}
-.opening-name{font-size:clamp(76px,13.2vw,190px);line-height:.78;letter-spacing:-.065em;font-weight:680;margin:0;max-width:1200px}
-.opening-name>span{display:block;overflow:hidden;padding:0 .08em .09em 0;animation:openingReveal .95s cubic-bezier(.2,.75,.2,1) both}
+.opening-name{font-size:clamp(76px,11.8vw,176px);line-height:.82;letter-spacing:-.065em;font-weight:680;margin:0;max-width:1200px;width:100%;padding-right:.12em}
+.opening-name>span{display:block;overflow:hidden;padding:0 .14em .09em 0;animation:openingReveal .95s cubic-bezier(.2,.75,.2,1) both}
 .opening-name>span:nth-child(2){animation-delay:.14s}
 @keyframes openingReveal{from{opacity:0;transform:translateY(70px);filter:blur(7px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 .opening-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:clamp(36px,7vh,84px);max-width:1050px}
